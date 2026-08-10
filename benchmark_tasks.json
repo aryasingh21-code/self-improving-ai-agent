@@ -1,0 +1,22 @@
+[
+    {
+        "task": "Fix failing tests.",
+        "repo": "eval/sample_repo"
+    },
+    {
+        "task": "Fix failing tests.",
+        "repo": "eval/calculator_repo"
+    },
+    {
+        "task": "Fix parser bug.",
+        "repo": "eval/parser_repo"
+    },
+    {
+        "task": "Fix failing API tests.",
+        "repo": "eval/api_repo"
+    },
+    {
+        "task": "Fix CLI argument parsing.",
+        "repo": "eval/cli_repo"
+    }
+]
